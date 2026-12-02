@@ -11,7 +11,7 @@
         <p class="detail-row"><strong>edad:</strong> {{ $pet['edad'] }}</p>
         <p class="detail-row"><strong>imagen:</strong>
             @if (!empty($pet['imagen_url']))
-                <img src="{{ $pet['imagen_url'] }}" alt="Imagen de {{ $pet['cedula'] }} {{ $pet['nombre'] }}" width="160">
+                <img src="{{ $pet['imagen_url'] }}" alt="Imagen de {{ $pet['nombre'] }} {{ $pet['edad'] }}" width="160">
             @else
                 Sin imagen
             @endif

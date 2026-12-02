@@ -37,10 +37,10 @@
             <label for="shop_id">shop</label>
             <select class="form-select" id="shop_id" name="shop_id">
                 <option value="">Seleccione un shop</option>
-                @isset($shops)
-                    @foreach ($shops as $shop)
+                @isset($shop)
+                    @foreach ($shop as $shop)
                         <option value="{{ $shop['id'] }}" @selected(old('shop_id') == $shop['id'])>
-                            {{ $shop['nombre'] }} - {{ $shop['estadio'] }}
+                            {{ $shop['lugar'] }} - {{ $shop['direccion'] }}
                         </option>
                     @endforeach
                 @else
